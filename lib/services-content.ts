@@ -484,9 +484,9 @@ export const SERVICES: ServiceContent[] = [
       pt: "Assistentes virtuais inteligentes para o seu negócio",
     },
     intro: {
-      es: "La mayoría de los clientes escribe fuera del horario laboral y se va con quien responda primero. Un asistente entrenado con tu catálogo, precios y políticas responde en segundos, cotiza, agenda y deja el registro en tu CRM.",
-      en: "Most customers write outside business hours and go with whoever answers first. An assistant trained on your catalog, prices and policies replies in seconds, quotes, books and logs everything in your CRM.",
-      pt: "A maioria dos clientes escreve fora do horário comercial e fica com quem responde primeiro. Um assistente treinado com seu catálogo, preços e políticas responde em segundos, cota, agenda e registra no seu CRM.",
+      es: "Muchos clientes escriben fuera del horario laboral y se van con quien responda primero. Un asistente entrenado con tu catálogo, precios y políticas responde en segundos, cotiza, agenda y deja el registro en tu CRM.",
+      en: "Many customers write outside business hours and go with whoever answers first. An assistant trained on your catalog, prices and policies replies in seconds, quotes, books and logs everything in your CRM.",
+      pt: "Muitos clientes escrevem fora do horário comercial e ficam com quem responde primeiro. Um assistente treinado com seu catálogo, preços e políticas responde em segundos, cota, agenda e registra no seu CRM.",
     },
     bullets: {
       es: [
