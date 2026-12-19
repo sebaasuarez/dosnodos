@@ -43,6 +43,10 @@ function tr(row: Review, lang: string, field: "quote" | "role"): string {
 }
 
 export function Reviews({ t, rows, lang = "es" }: ReviewsProps) {
+  // Sin reseñas reales cargadas desde /admin no se muestra la sección: las de
+  // ejemplo de i18n no son de clientes reales y no deben publicarse.
+  if (!rows || !rows.length) return null
+
   const items: CardData[] =
     rows && rows.length
       ? rows.map((r) => ({

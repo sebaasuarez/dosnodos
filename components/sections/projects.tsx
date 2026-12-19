@@ -166,6 +166,10 @@ function tr(
 }
 
 export function Projects({ t, rows, lang = "es" }: ProjectsProps) {
+  // Sin proyectos reales cargados desde /admin no se muestra la sección: los
+  // textos de ejemplo de i18n no son casos reales y no deben publicarse.
+  if (!rows || !rows.length) return null
+
   const items: CardData[] =
     rows && rows.length
       ? rows.map((r) => ({

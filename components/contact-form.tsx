@@ -149,7 +149,7 @@ export default function ContactForm({ language }: ContactFormProps) {
         <input
           id="cf-email"
           type="email"
-          placeholder="tu@empresa.com"
+          placeholder="tu@correo.com"
           autoComplete="email"
           disabled={isSubmitting}
           aria-invalid={!!errors.email}

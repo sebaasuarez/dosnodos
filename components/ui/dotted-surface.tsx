@@ -69,7 +69,15 @@ export function DottedSurface({ className, ...props }: DottedSurfaceProps) {
     // hace que los puntos lleguen hasta el borde superior del hero.
     camera.lookAt(0, 0, 540 * K)
 
-    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: !isMobile })
+    // Sin WebGL (aceleración apagada, GPU bloqueada, navegadores viejos o de
+    // bots) three.js lanza al crear el renderer y tumba toda la página. El
+    // fondo es decorativo: si falla, simplemente no se pinta.
+    let renderer: THREE.WebGLRenderer
+    try {
+      renderer = new THREE.WebGLRenderer({ alpha: true, antialias: !isMobile })
+    } catch {
+      return
+    }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2))
     renderer.setSize(width, height)
     renderer.setClearColor(scene.fog.color, 0)

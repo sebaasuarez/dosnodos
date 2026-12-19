@@ -209,34 +209,34 @@ export const translations: Record<Language, Translation> = {
       cta: "Agendar reunión",
     },
     hero: {
-      eyebrow: "IA · Automatización · Desarrollo",
+      eyebrow: "Agencia digital · Medellín",
       titleLead: "Conectamos",
       tech: "tecnología",
       connector: "con",
       people: "personas",
       subtitle:
-        "Ayudamos a empresas a vender más, responder más rápido y trabajar mejor — con automatización, asistentes con IA y plataformas a la medida.",
+        "Somos la agencia digital que tu empresa o emprendimiento necesita. Primero entendemos el problema; después construimos lo que lo resuelve: una página que vende, una tienda, una app o un proceso que deja de hacerse a mano.",
       ctaPrimary: "Agendar reunión",
       ctaSecondary: "Ver servicios",
       note: "30 min · sin costo · con diagnóstico",
       diagram: {
-        people: "PERSONAS",
+        people: "TU NEGOCIO",
         results: "RESULTADOS",
-        whatsapp: "WhatsApp",
-        email: "Correo",
-        site: "Sitio web",
+        whatsapp: "Una idea",
+        email: "Un problema",
+        site: "Una meta",
         node: "dos nodos",
-        result1: "✓ Cotización · 40s",
-        result2: "✓ CRM actualizado",
-        result3: "★ Reunión agendada",
-        aria: "Diagrama: canales de personas (WhatsApp, correo, sitio web) conectados por Dos Nodos hacia resultados: cotización en 40 segundos, CRM actualizado y reunión agendada",
+        result1: "✓ Más ventas",
+        result2: "✓ Menos trabajo manual",
+        result3: "★ Crecimiento",
+        aria: "Diagrama: una idea, un problema o una meta de tu negocio pasan por Dos Nodos y se convierten en más ventas, menos trabajo manual y crecimiento",
       },
     },
     metrics: {
-      responseTime: { value: "−80%", label: "en tiempo de respuesta a clientes" },
-      availability: { value: "24/7", label: "atención y ventas, sin turnos" },
-      quotes: { value: "3×", label: "cotizaciones procesadas por día" },
-      speed: { value: "40s", label: "de una pregunta a una cotización" },
+      responseTime: { value: "30 min", label: "de diagnóstico, sin costo" },
+      availability: { value: "Sin IVA", label: "precio final, sin sorpresas" },
+      quotes: { value: "3–5 días", label: "para publicar tu landing" },
+      speed: { value: "ES · EN · PT", label: "atendemos en tres idiomas" },
     },
     services: {
       eyebrow: "Servicios",
@@ -311,17 +311,16 @@ export const translations: Record<Language, Translation> = {
           ],
         },
         {
-          eyebrow: "IA, Automatización & Crecimiento",
-          title: "Tecnología que trabaja sola",
-          description: "Vender y operar sin fricción, también fuera del horario laboral.",
+          eyebrow: "Crecimiento & Automatización",
+          title: "Más clientes, menos trabajo a mano",
+          description: "Que te encuentren, que te recuerden y que tu operación corra sola.",
           items: [
             {
               id: "ai-assistant",
               title: "Asistentes Virtuales Inteligentes",
               description:
                 "Atienden, cotizan y agendan por WhatsApp y correo, 24/7, con la información de tu negocio.",
-              chips: ["WhatsApp API", "24/7"],
-              badge: "ESTRELLA",
+              chips: ["WhatsApp", "Correo", "24/7"],
             },
             {
               id: "automation",
@@ -347,7 +346,7 @@ export const translations: Record<Language, Translation> = {
     },
     projects: {
       eyebrow: "Proyectos",
-      title: "Resultados que se miden.",
+      title: "Lo que hemos construido.",
       items: {
         distribuidora: {
           tag: "Asistente IA + ERP",
@@ -412,7 +411,7 @@ export const translations: Record<Language, Translation> = {
         {
           question: "¿Cuánto cuesta un sitio web o una tienda en línea?",
           answer:
-            "Depende del alcance. Un sitio corporativo suele ir de 6 a 12 semanas de trabajo y una tienda e‑Commerce depende del catálogo y las integraciones. Entregamos por etapas y cotizamos con precio cerrado después de una reunión de diagnóstico de 30 minutos, sin costo.",
+            "Una landing para tu negocio arranca desde $650.000. Es precio final: no cobramos IVA. Dominio y hosting van aparte. Sitios corporativos, tiendas y desarrollos a la medida se cotizan con precio cerrado después de una reunión de diagnóstico de 30 minutos, sin costo.",
         },
         {
           question: "¿Cuánto tarda un proyecto?",
@@ -427,7 +426,12 @@ export const translations: Record<Language, Translation> = {
         {
           question: "¿Qué es un asistente virtual inteligente y para qué sirve?",
           answer:
-            "Es un asistente entrenado con la información de tu negocio que responde por WhatsApp o correo las 24 horas: atiende preguntas, cotiza, agenda citas y registra cada contacto en tu CRM. Nuestros clientes pasan de horas a menos de un minuto en enviar una cotización.",
+            "Es un asistente entrenado con la información de tu negocio que responde por WhatsApp o correo las 24 horas: atiende preguntas, cotiza, agenda citas y registra cada contacto en tu CRM. Lo recomendamos cuando tu equipo ya no alcanza a responder todo a tiempo.",
+        },
+        {
+          question: "¿Tienen planes mensuales?",
+          answer:
+            "Sí. Además del proyecto de pago único, ofrecemos mantenimiento mensual y landing por suscripción, sin pago inicial. Así tu sitio sigue actualizado, seguro y mejorando con lo que dicen las métricas.",
         },
         {
           question: "¿Trabajan con empresas fuera de Colombia?",
@@ -437,7 +441,7 @@ export const translations: Record<Language, Translation> = {
         {
           question: "¿Cómo empiezo a trabajar con Dos Nodos?",
           answer:
-            "Agenda una reunión de 30 minutos sin costo en dosnodos.com.co o escríbenos por WhatsApp. En esa sesión revisamos tu operación y sales con un diagnóstico concreto de qué se puede automatizar o construir primero.",
+            "Agenda una reunión de 30 minutos sin costo o escríbenos por WhatsApp. Nos cuentas qué necesita tu empresa o emprendimiento y sales con un diagnóstico concreto, una propuesta y un precio cerrado.",
         },
       ],
     },
@@ -461,12 +465,12 @@ export const translations: Record<Language, Translation> = {
       titleLead: "Hablemos de",
       titleAccent: "tu operación.",
       subtitle:
-        "En 30 minutos encontramos al menos un proceso que puedes dejar de hacer a mano. Sin costo, sin compromiso.",
+        "Cuéntanos qué necesita tu empresa o emprendimiento. En 30 minutos te decimos cómo lo resolveríamos y cuánto cuesta. Sin costo, sin compromiso.",
       whatsapp: "WhatsApp +57 312 734 4026",
       email: "hola@dosnodos.com.co",
       form: {
         name: "Nombre",
-        email: "Correo de trabajo",
+        email: "Correo",
         company: "Empresa",
         phone: "Teléfono",
         message: "¿Qué quieres mejorar? Ej: responder más rápido por WhatsApp",
@@ -524,34 +528,34 @@ export const translations: Record<Language, Translation> = {
       cta: "Book a meeting",
     },
     hero: {
-      eyebrow: "AI · Automation · Development",
+      eyebrow: "Digital agency · Medellín",
       titleLead: "We connect",
       tech: "technology",
       connector: "with",
       people: "people",
       subtitle:
-        "We help companies sell more, respond faster and work better — with automation, AI assistants and custom-built platforms.",
+        "We're the digital agency your company or startup needs. First we understand the problem; then we build what solves it: a site that sells, a store, an app or a process that stops being done by hand.",
       ctaPrimary: "Book a meeting",
       ctaSecondary: "See services",
       note: "30 min · free · with a diagnosis",
       diagram: {
-        people: "PEOPLE",
+        people: "YOUR BUSINESS",
         results: "RESULTS",
-        whatsapp: "WhatsApp",
-        email: "Email",
-        site: "Website",
+        whatsapp: "An idea",
+        email: "A problem",
+        site: "A goal",
         node: "dos nodos",
-        result1: "✓ Quote · 40s",
-        result2: "✓ CRM updated",
-        result3: "★ Meeting booked",
-        aria: "Diagram: people channels (WhatsApp, email, website) connected by Dos Nodos to results: a quote in 40 seconds, updated CRM and a booked meeting",
+        result1: "✓ More sales",
+        result2: "✓ Less manual work",
+        result3: "★ Growth",
+        aria: "Diagram: an idea, a problem or a goal of your business goes through Dos Nodos and turns into more sales, less manual work and growth",
       },
     },
     metrics: {
-      responseTime: { value: "−80%", label: "in customer response time" },
-      availability: { value: "24/7", label: "service and sales, no shifts" },
-      quotes: { value: "3×", label: "quotes processed per day" },
-      speed: { value: "40s", label: "from a question to a quote" },
+      responseTime: { value: "30 min", label: "free diagnosis call" },
+      availability: { value: "No VAT", label: "the price you see is the final price" },
+      quotes: { value: "3–5 days", label: "to launch your landing page" },
+      speed: { value: "ES · EN · PT", label: "we work in three languages" },
     },
     services: {
       eyebrow: "Services",
@@ -623,17 +627,16 @@ export const translations: Record<Language, Translation> = {
           ],
         },
         {
-          eyebrow: "AI, Automation & Growth",
-          title: "Technology that works on its own",
-          description: "Sell and operate without friction, also outside business hours.",
+          eyebrow: "Growth & Automation",
+          title: "More customers, less manual work",
+          description: "Get found, get remembered and let your operation run on its own.",
           items: [
             {
               id: "ai-assistant",
               title: "Intelligent Virtual Assistants",
               description:
                 "They answer, quote and schedule over WhatsApp and email, 24/7, trained on your business.",
-              chips: ["WhatsApp API", "24/7"],
-              badge: "FLAGSHIP",
+              chips: ["WhatsApp", "Email", "24/7"],
             },
             {
               id: "automation",
@@ -659,7 +662,7 @@ export const translations: Record<Language, Translation> = {
     },
     projects: {
       eyebrow: "Projects",
-      title: "Results you can measure.",
+      title: "What we've built.",
       items: {
         distribuidora: {
           tag: "AI Assistant + ERP",
@@ -723,7 +726,7 @@ export const translations: Record<Language, Translation> = {
         {
           question: "How much does a website or online store cost?",
           answer:
-            "It depends on scope. A corporate site usually takes 6 to 12 weeks, and an e‑Commerce store depends on catalog size and integrations. We deliver in stages and quote a fixed price after a free 30-minute diagnosis call.",
+            "A landing page for your business starts at $650,000 COP. That is the final price: we don't charge VAT. Domain and hosting are separate. Corporate sites, stores and custom builds get a fixed-price quote after a free 30-minute diagnosis call.",
         },
         {
           question: "How long does a project take?",
@@ -738,7 +741,12 @@ export const translations: Record<Language, Translation> = {
         {
           question: "What is an intelligent virtual assistant and what is it for?",
           answer:
-            "It's an assistant trained on your business information that answers over WhatsApp or email 24/7: it handles questions, sends quotes, books appointments and logs every contact in your CRM. Our clients go from hours to under a minute to send a quote.",
+            "It's an assistant trained on your business information that answers over WhatsApp or email 24/7: it handles questions, sends quotes, books appointments and logs every contact in your CRM. We recommend it when your team can no longer answer everything on time.",
+        },
+        {
+          question: "Do you offer monthly plans?",
+          answer:
+            "Yes. Besides one-time projects, we offer monthly maintenance and a landing page by subscription, with no upfront payment. Your site stays updated, secure and improving with what the metrics show.",
         },
         {
           question: "Do you work with companies outside Colombia?",
@@ -748,7 +756,7 @@ export const translations: Record<Language, Translation> = {
         {
           question: "How do I start working with Dos Nodos?",
           answer:
-            "Book a free 30-minute call at dosnodos.com.co or message us on WhatsApp. In that session we review your operation and you leave with a concrete diagnosis of what to automate or build first.",
+            "Book a free 30-minute call or message us on WhatsApp. Tell us what your company or startup needs and you leave with a concrete diagnosis, a proposal and a fixed price.",
         },
       ],
     },
@@ -771,12 +779,12 @@ export const translations: Record<Language, Translation> = {
       titleLead: "Let's talk about",
       titleAccent: "your operation.",
       subtitle:
-        "In 30 minutes we'll find at least one process you can stop doing by hand. Free, no commitment.",
+        "Tell us what your company or startup needs. In 30 minutes we'll tell you how we'd solve it and what it costs. Free, no commitment.",
       whatsapp: "WhatsApp +57 312 734 4026",
       email: "hola@dosnodos.com.co",
       form: {
         name: "Name",
-        email: "Work email",
+        email: "Email",
         company: "Company",
         phone: "Phone",
         message: "What do you want to improve? E.g.: respond faster on WhatsApp",
@@ -834,34 +842,34 @@ export const translations: Record<Language, Translation> = {
       cta: "Agendar reunião",
     },
     hero: {
-      eyebrow: "IA · Automação · Desenvolvimento",
+      eyebrow: "Agência digital · Medellín",
       titleLead: "Conectamos",
       tech: "tecnologia",
       connector: "com",
       people: "pessoas",
       subtitle:
-        "Ajudamos empresas a vender mais, responder mais rápido e trabalhar melhor — com automação, assistentes com IA e plataformas sob medida.",
+        "Somos a agência digital de que sua empresa ou seu negócio precisa. Primeiro entendemos o problema; depois construímos o que o resolve: um site que vende, uma loja, um app ou um processo que deixa de ser feito à mão.",
       ctaPrimary: "Agendar reunião",
       ctaSecondary: "Ver serviços",
       note: "30 min · sem custo · com diagnóstico",
       diagram: {
-        people: "PESSOAS",
+        people: "SEU NEGÓCIO",
         results: "RESULTADOS",
-        whatsapp: "WhatsApp",
-        email: "E-mail",
-        site: "Site",
+        whatsapp: "Uma ideia",
+        email: "Um problema",
+        site: "Uma meta",
         node: "dos nodos",
-        result1: "✓ Cotação · 40s",
-        result2: "✓ CRM atualizado",
-        result3: "★ Reunião agendada",
-        aria: "Diagrama: canais de pessoas (WhatsApp, e-mail, site) conectados pela Dos Nodos a resultados: cotação em 40 segundos, CRM atualizado e reunião agendada",
+        result1: "✓ Mais vendas",
+        result2: "✓ Menos trabalho manual",
+        result3: "★ Crescimento",
+        aria: "Diagrama: uma ideia, um problema ou uma meta do seu negócio passam pela Dos Nodos e viram mais vendas, menos trabalho manual e crescimento",
       },
     },
     metrics: {
-      responseTime: { value: "−80%", label: "no tempo de resposta ao cliente" },
-      availability: { value: "24/7", label: "atendimento e vendas, sem turnos" },
-      quotes: { value: "3×", label: "cotações processadas por dia" },
-      speed: { value: "40s", label: "de uma pergunta a uma cotação" },
+      responseTime: { value: "30 min", label: "de diagnóstico, sem custo" },
+      availability: { value: "Sem IVA", label: "preço final, sem surpresas" },
+      quotes: { value: "3–5 dias", label: "para publicar sua landing" },
+      speed: { value: "ES · EN · PT", label: "atendemos em três idiomas" },
     },
     services: {
       eyebrow: "Serviços",
@@ -934,17 +942,16 @@ export const translations: Record<Language, Translation> = {
           ],
         },
         {
-          eyebrow: "IA, Automação & Crescimento",
-          title: "Tecnologia que trabalha sozinha",
-          description: "Vender e operar sem atrito, também fora do horário comercial.",
+          eyebrow: "Crescimento & Automação",
+          title: "Mais clientes, menos trabalho manual",
+          description: "Que te encontrem, que lembrem de você e que sua operação rode sozinha.",
           items: [
             {
               id: "ai-assistant",
               title: "Assistentes Virtuais Inteligentes",
               description:
                 "Atendem, cotam e agendam por WhatsApp e e-mail, 24/7, treinados com seu negócio.",
-              chips: ["WhatsApp API", "24/7"],
-              badge: "DESTAQUE",
+              chips: ["WhatsApp", "E-mail", "24/7"],
             },
             {
               id: "automation",
@@ -971,7 +978,7 @@ export const translations: Record<Language, Translation> = {
     },
     projects: {
       eyebrow: "Projetos",
-      title: "Resultados que se medem.",
+      title: "O que já construímos.",
       items: {
         distribuidora: {
           tag: "Assistente IA + ERP",
@@ -1034,7 +1041,7 @@ export const translations: Record<Language, Translation> = {
         {
           question: "Quanto custa um site ou uma loja online?",
           answer:
-            "Depende do escopo. Um site corporativo leva de 6 a 12 semanas e uma loja e‑Commerce depende do catálogo e das integrações. Entregamos por etapas e orçamos com preço fechado após uma reunião de diagnóstico de 30 minutos, sem custo.",
+            "Uma landing para o seu negócio começa em $650.000 COP. É o preço final: não cobramos IVA. Domínio e hospedagem são à parte. Sites corporativos, lojas e projetos sob medida recebem orçamento com preço fechado após uma reunião de diagnóstico de 30 minutos, sem custo.",
         },
         {
           question: "Quanto tempo leva um projeto?",
@@ -1049,7 +1056,12 @@ export const translations: Record<Language, Translation> = {
         {
           question: "O que é um assistente virtual inteligente e para que serve?",
           answer:
-            "É um assistente treinado com as informações do seu negócio que responde por WhatsApp ou e-mail 24 horas: atende perguntas, envia cotações, agenda compromissos e registra cada contato no seu CRM. Nossos clientes passam de horas para menos de um minuto para enviar uma cotação.",
+            "É um assistente treinado com as informações do seu negócio que responde por WhatsApp ou e-mail 24 horas: atende perguntas, envia cotações, agenda compromissos e registra cada contato no seu CRM. Recomendamos quando sua equipe já não consegue responder tudo a tempo.",
+        },
+        {
+          question: "Vocês têm planos mensais?",
+          answer:
+            "Sim. Além do projeto de pagamento único, oferecemos manutenção mensal e landing por assinatura, sem pagamento inicial. Assim seu site continua atualizado, seguro e melhorando com o que as métricas mostram.",
         },
         {
           question: "Vocês trabalham com empresas fora da Colômbia?",
@@ -1059,7 +1071,7 @@ export const translations: Record<Language, Translation> = {
         {
           question: "Como começo a trabalhar com a Dos Nodos?",
           answer:
-            "Agende uma reunião de 30 minutos sem custo em dosnodos.com.co ou fale com a gente no WhatsApp. Nessa conversa revisamos sua operação e você sai com um diagnóstico concreto do que automatizar ou construir primeiro.",
+            "Agende uma reunião de 30 minutos sem custo ou fale com a gente no WhatsApp. Conte o que sua empresa ou seu negócio precisa e saia com um diagnóstico concreto, uma proposta e um preço fechado.",
         },
       ],
     },
@@ -1083,12 +1095,12 @@ export const translations: Record<Language, Translation> = {
       titleLead: "Vamos falar da",
       titleAccent: "sua operação.",
       subtitle:
-        "Em 30 minutos encontramos ao menos um processo que você pode deixar de fazer à mão. Sem custo, sem compromisso.",
+        "Conte o que sua empresa ou seu negócio precisa. Em 30 minutos dizemos como resolveríamos e quanto custa. Sem custo, sem compromisso.",
       whatsapp: "WhatsApp +57 312 734 4026",
       email: "hola@dosnodos.com.co",
       form: {
         name: "Nome",
-        email: "E-mail de trabalho",
+        email: "E-mail",
         company: "Empresa",
         phone: "Telefone",
         message: "O que você quer melhorar? Ex: responder mais rápido no WhatsApp",
